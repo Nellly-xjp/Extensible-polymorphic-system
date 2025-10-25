@@ -1,0 +1,1 @@
+During this practical work, I learned how to create a computer configurator, use inheritance, interfaces, and polymorphism in Java. I understood how the Builder pattern works, how to combine objects through association, and create complex systems from different elements.
